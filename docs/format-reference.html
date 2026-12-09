@@ -473,7 +473,7 @@
   /* ===== Mobile ===== */
   @media (max-width: 900px) {
     .doc-wrap {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 2rem;
       padding: 1.5rem 1.25rem 4rem;
     }
@@ -494,6 +494,13 @@
 
     .toc .sub {
       display: none;
+    }
+
+    /* wide tables scroll sideways inside the page instead of widening it */
+    .doc-content table {
+      display: block;
+      max-width: 100%;
+      overflow-x: auto;
     }
 
     .doc-content h1 { font-size: 1.8rem; }
