@@ -1,5 +1,8 @@
 # How to Use Raider Quiz Builder
 
+> **December 2026:** the school's ChatGPT for Teachers workspace no longer has custom GPTs, so the Raider Quiz Builder Assistant GPT link is dead and the GPT route below no longer works. Teachers now use the **Coach me through it** card on the site: a copy-paste prompt (adapted from `gpt-instructions-trimmed.txt`) that they paste into Claude or ChatGPT with the For your AI file attached.
+
+
 Recipes for the most common workflows. Each one is short — pick the one that matches what you're trying to do.
 
 - [Recipe 1: I have a Word doc full of questions. Get them into Canvas.](#recipe-1-convert-a-word-doc-quiz)

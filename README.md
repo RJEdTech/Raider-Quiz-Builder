@@ -30,7 +30,7 @@ Quick version of the workflow:
 
    Both are covered step by step on the site, under *Importing into Canvas*. The Classic route is a course-level import: unless your admin has enabled *New Quizzes Migration During Course Import/Copy*, it produces a Classic quiz and a question bank, not a New Quiz.
 
-To have an AI build the quiz file for you, click the **AI prompt** card on the site, paste the prompt into Claude, Flint, or ChatGPT, and ask for a quiz on your topic. Or use the [Raider Quiz Builder Assistant](https://chatgpt.com/g/g-6a075cc27a0481918450f67b4c852a58-raider-quiz-builder-assistant), the school's custom GPT &mdash; it interviews you about the unit first and hands back a ready-to-convert file, no copy-paste. Requires a ChatGPT for Teachers account.
+To have an AI build the quiz file for you, click the **AI prompt** card on the site, paste the prompt into Claude, Flint, or ChatGPT, and ask for a quiz on your topic. Or use the **Coach me through it** card: attach the For your AI file and paste that prompt, and the AI interviews you about the unit first, then hands back a ready-to-convert file. (This replaces the Raider Quiz Builder Assistant GPT, which is no longer available.)
 
 ## Repository layout
 
@@ -47,7 +47,7 @@ To have an AI build the quiz file for you, click the **AI prompt** card on the s
 │   ├── for-your-ai.md                  Drop into any AI to write quiz files
 │   ├── ai-prompt.md                    Paste-ready prompt for LLMs
 │   ├── ai-deployment.md                Setup instructions for the GPT and Flint Activity
-│   ├── gpt-instructions-trimmed.txt    The Assistant GPT's live system prompt
+│   ├── gpt-instructions-trimmed.txt    The retired Assistant GPT's system prompt (source of the Coach me through it prompt)
 │   └── how-to.md                       Earlier Markdown draft of how-to.html — not linked anywhere
 ├── templates/                          Starter files (txt, docx, GROUP example)
 └── samples/                            Ready-to-import sample .zip files

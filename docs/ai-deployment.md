@@ -1,5 +1,7 @@
 # AI Deployment
 
+> **December 2026:** the school's ChatGPT for Teachers workspace no longer has custom GPTs, so the Raider Quiz Builder Assistant GPT link is dead and the GPT route below no longer works. Teachers now use the **Coach me through it** card on the site: a copy-paste prompt (adapted from `gpt-instructions-trimmed.txt`) that they paste into Claude or ChatGPT with the For your AI file attached.
+
 Two ways to give teachers AI-powered quiz file generation: as a **ChatGPT GPT** (using the ChatGPT for Teachers license) or as a **Flint Activity** (using the Flint K-12 license). Both use the same underlying instructions. Pick whichever platform your teachers already use — or deploy both.
 
 The standalone [AI prompt](ai-prompt.md) remains available for teachers using Claude or other LLMs without a school deployment.
